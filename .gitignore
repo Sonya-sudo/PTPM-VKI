@@ -1,0 +1,34 @@
+# --- Виртуальные окружения ---
+venv/
+.venv/
+env/
+ENV/
+
+# --- Кэш Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Файлы сборки и упаковки ---
+build/
+dist/
+*.egg-info/
+*.egg
+
+# --- Отчёты о покрытии тестами ---
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+
+# --- Файлы баз данных SQLite (если появятся при ручном запуске) ---
+*.db
+*.sqlite
+*.sqlite3
+
+# --- IDE и редакторы ---
+.idea/
+.vscode/
+*.swp
+.DS_Store
