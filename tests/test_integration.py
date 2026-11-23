@@ -1,10 +1,3 @@
-"""Тесты для проекта «Калькулятор».
-
-Состав:
-- 2 юнит-теста (Calculator и Database по отдельности, не дублируют лабу №2)
-- 4 интеграционных (Controller + все классы вместе, с mock для IO и Notifier)
-"""
-
 import unittest
 from unittest.mock import Mock
 from unittest.mock import patch
