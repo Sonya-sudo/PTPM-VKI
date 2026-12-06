@@ -1,0 +1,35 @@
+# --- Виртуальные окружения ---
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# --- Кэш Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# --- Файлы сборки и дистрибутивы ---
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- Настройки IDE (PyCharm / VS Code) ---
+.idea/
+.vscode/
+*.iml
+
+# --- Покрытие кода (тесты) ---
+htmlcov/
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+
+# --- Операционные системы ---
+.DS_Store
+Thumbs.db
