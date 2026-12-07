@@ -45,7 +45,6 @@ class TestConverter(unittest.TestCase):
     def test_negative_integer(self):
         self.assertEqual(Converter.convert(-20.0), -25)  # int(-20.0) = -20, -20 - 5 = -25
 
-    # ---------- x ∈ (-∞; -30.5] -> -2000 ----------
     def test_negative_high_boundary(self):
         self.assertEqual(Converter.convert(-30.5), -2000)
 
